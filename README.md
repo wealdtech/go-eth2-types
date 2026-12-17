@@ -34,7 +34,7 @@ Please read the [Go documentation for this library](https://godoc.org/github.com
 
 ## Maintainers
 
-Jim McDonald: [@mcdee](https://github.com/mcdee).
+Chris Berry: [@bez625](https://github.com/Bez625).
 
 ## Contribute
 
